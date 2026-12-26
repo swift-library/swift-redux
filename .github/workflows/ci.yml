@@ -14,4 +14,4 @@ permissions:
   actions: read
 jobs:
   validate:
-    uses: swift-library/github-workflows/.github/workflows/swift-package.yml@9295c85464431165234e1e0d25e0b1d710d8e4e2
+    uses: swift-library/github-workflows/.github/workflows/swift-package.yml@99e86dba7d2d69b8a002efc72a06420b4d02ce8f

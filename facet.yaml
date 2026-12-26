@@ -3,7 +3,7 @@ sources:
   swift-library:
     url: https://github.com/swift-library/.github
     requirement: {branch: master}
-    subpath: .agent
+    subpath: .agents
 components:
   - kind: instructions
     agents: [claude-code, codex]
